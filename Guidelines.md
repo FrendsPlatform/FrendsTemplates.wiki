@@ -29,3 +29,15 @@
 
 - Templates should adhere to .NET 8.0 standards.
 - Use only official, non-legacy tasks in templates.
+
+# Overall Working Process
+
+- Roadmap is defined
+- Project board is filled with backlog
+- Closest to implementation templates get groomed
+- Templates (issues) get assigned to people for implementation
+- After implementation the templates submitted for review by another team member
+  - The review should include a link to Frends process
+- Problems in implementation are solved during the review process
+  - Reviewer check that all template best practices are met
+- Template is released after the review is completed
