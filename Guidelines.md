@@ -1,12 +1,45 @@
 # Template Naming Conventions
 
-- Template names should be descriptive and understandable for non-technical users. For example, "Send Email Alert When A Product Is Sold With Too Little EBIT".
-- Template descriptions should elaborate on the use case and be formatted using Markdown. The portal will provide additional, more detailed descriptions.
-- Template tags should categorize templates, similar to tasks.frends.com, for easier navigation. Examples include "Cloud", "Azure", "Storage".
-- Template versioning follows standard practices:
-  - Major version bump for breaking changes.
-  - Minor version bump for non-breaking changes.
-- Templates should include additional documentation within the process picture, such as task descriptions as tooltips and annotations according to BPMN 2.0.
+## Template names
+
+Template names should be descriptive and understandable for non-technical users.
+
+Example:
+
+> Send Email Alert When A Product Is Sold With Too Little EBIT".
+
+## Template descriptions
+
+### Short description
+
+Short description of the template is written inside Frends UI as process description
+
+Template descriptions should elaborate on the use case and be formatted using Markdown.
+
+Example:
+
+> This process will retrieve a **Json file** from the specified **SFTP** server.
+>
+> It will take the contents of of the file and use it to  create an **MS SQL Server** update statement. It will then execute the statement on the specified **MS SQL Server**.
+
+### Long description
+
+Long description should be written to `long-description.md` file. They should include a more elaborate and detailed description of the process. TODO: Example.
+
+## Tags
+
+Template tags should be a categorization similar to that of tasks.frends.com currently. This will be used to group templates in different views to allow users to find similar templates according to the category.
+
+Example:
+
+> "Cloud", "Azure", "Storage" ,”SFTP”, “MS SQL”.
+
+## Template versioning
+
+Template versioning follows standard practices:
+
+- Major version bump for breaking changes.
+- Minor version bump for non-breaking changes.
 
 # Template Return Values
 
