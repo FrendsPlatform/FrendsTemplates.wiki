@@ -26,7 +26,15 @@ Example:
 
 #### Long description
 
-Long description should be written to `long-description.md` file. They should include a more elaborate and detailed description of the process. TODO: Example.
+Long description should be written to `long-description.md` file. They should include a more elaborate and detailed description of the process. Example can be found [here](https://github.com/FrendsPlatform/FrendsTemplates/blob/main/Example/FTP/Save%20FTP%20files%20to%20local%20disk/long-description.md).
+
+- Long description must include an overall SVG snapshot of the template
+- It also must include the following sections:
+  - General introduction to the template (without a header)
+  - Prerequisites
+  - Implementation and Usage Notes
+  - Error Handling
+  - Template Variables
 
 ### Tags
 
