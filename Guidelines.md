@@ -126,6 +126,34 @@ Examples of business logic errors: invalid data in input, remote service returni
 - Descriptive marketing text should outline the template's functionality.
   - Utilize a GPT assistant to generate consistent marketing text for each template, using the process picture and additional prompts from users.
 
+## Submitting the Template for Review
+
+After template development is done inside Frends UI you should create a branch with you template, along with additional documentation and metadata and submit a pull request to main branch of the FrendsTemplates repository. The pull request should contain the following files:
+
+- **long-description.md** - contains full template description along with intro, usage, configuration options and any other relevant information. This is used by the Template Portal.
+- **assets/*** - this folder can contain any images or assets used in the *long-description.md* file.
+- **process.json** - the template itself
+- **metadata.json** - the template metadata, including its name, version and any integrated systems, that cannot be deducted by looking at the tasks used in the process.
+
+Metadata.json contents should be as follows:
+```
+{ 
+  "name": "Excel to Gmail",
+  "version": "1.0.1",
+  "tags": [
+    "AWS",
+    "Cloud",
+    "Storage"
+  ],
+  "additionalSystemsUsed": [
+    "System1",
+    "System2"
+  ]
+}
+```
+
+Note that additional systems should include only those systems, which do not have a Frends own task. E.g. if you use Azure Blob Storage via HTTP (and not via Frends task) - you should include that system to additional systems in metadata - this way we can later detect that Azure Blob Storage is used inside the template.
+
 ## Overall Working Process
 
 - Roadmap is defined
