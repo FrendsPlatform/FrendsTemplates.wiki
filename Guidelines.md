@@ -57,6 +57,10 @@ Template versioning follows standard practices:
 
 The target framework for processes should always be .NET 8.0.
 
+### Variable names
+
+Template process variables (and any variables created inside process) should start with lower-case, so that they are consistent across the whole process.
+
 ### C# Code
 
 Try to avoid large blocks of C# code in Code elements, make the process as low-code/no-code as possible.
