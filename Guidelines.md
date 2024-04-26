@@ -59,7 +59,11 @@ The target framework for processes should always be .NET 8.0.
 
 ### Variable names
 
-Template process variables (and any variables created inside process) should start with lower-case, so that they are consistent across the whole process.
+Template process variables (and any variables created inside process) should start with capital letters and local variables should start with lower-case letters. This way they are easily distinguishable during development.
+
+### Naming elements
+
+Task names and other element's names (ifs, foreach loops etc) should use normal punctuation and capitalisation. So write "Upload file to SFTP server" and **not** "Upload File to SFTP Server".
 
 ### C# Code
 
